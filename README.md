@@ -20,3 +20,9 @@ Kode singkat bukan password atau pemicu global. Chat baru harus dapat menemukan 
 Gunakan foto produk asli sebagai referensi. Jangan mengarang spesifikasi/harga. Aktifkan pengungkapan AI dan affiliate yang relevan saat posting. Jangan menyimpan token, password atau informasi pribadi di repo.
 
 Repo awalnya public; ubah menjadi private jika ingin melindungi workflow. Jangan gunakan kode aktivasi sebagai pengaman.
+
+## Mode ide sebelum produksi
+
+> GPD::IDEAS — baca CREATIVE_DIRECTOR.md dan MASTER_PROMPT.md di repo dimaskurniawan-dev/affiliate. Bantu gw bikin ide outfit dan isi brief.
+
+[CREATIVE_DIRECTOR.md](CREATIVE_DIRECTOR.md) memuat aturan brainstorming tema, hook, setting visual, pengenalan pakaian berdasarkan foto, headline dan format isian. Kirim tema atau foto produk; lanjutkan ke GPD::WAKEUP setelah brief siap. Kedua mode bisa dipakai dalam satu chat. Jangan menganggap form di chat lain otomatis terisi.
