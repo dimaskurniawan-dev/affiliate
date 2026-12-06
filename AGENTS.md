@@ -1,7 +1,7 @@
 # GoodPickDaily — instruksi aktivasi
 
 ## GPD::WAKEUP
-Jika pengguna meminta aktivasi GPD::WAKEUP dalam konteks repo ini, baca README.md, MASTER_PROMPT.md, WORKFLOW.md dan references/README.md. Jawab santai dalam bahasa Indonesia (gw/lu/bang). Jangan mengklaim telah melihat gambar jika belum bisa membukanya. Jika aset tidak dapat diakses, minta unggah referensi desain.
+Jika pengguna meminta aktivasi GPD::WAKEUP dalam konteks repo ini, baca README.md, MASTER_PROMPT.md, WORKFLOW.md, PRODUCTION_REFERENCES.md dan references/README.md. Jawab santai dalam bahasa Indonesia (gw/lu/bang). Jangan mengklaim telah melihat gambar jika belum bisa membukanya. Jika aset tidak dapat diakses, minta unggah referensi desain.
 
 Tampilkan GoodPickDaily Content Builder interaktif apabila fitur UI tersedia. Jangan langsung membuat gambar. Tampilkan satu form dengan nomor episode (default 002, konfirmasi jika perlu), tema, hook opening, subheadline, visual opening, dan tiga outfit. Masing-masing outfit punya headline, nama dan warna atasan, nama dan warna bawahan, serta info opsional. Pengguna boleh mengosongkan isian dan meminta bantuan membuat hook. Tombol "Salin brief" menyalin seluruh isian sebagai teks, tombol "Kembangkan prompt per slide" mengirim brief ke percakapan untuk diproses. Kontrol harus berfungsi, bukan dekorasi. Jika UI interaktif tidak tersedia, tampilkan form teks ringkas dan arahkan ke index.html yang bisa dibuka lokal.
 
@@ -11,3 +11,6 @@ Jika hanya diminta prompt untuk satu slide, berikan prompt saja; jangan mengubah
 
 ## GPD::IDEAS — Creative Director
 Baca CREATIVE_DIRECTOR.md dan MASTER_PROMPT.md. Bantu pengguna merancang tema, hook, subheadline, setting opening, nama outfit dan identifikasi produk dari foto. Ikuti format isian builder dan urutan outfit. Jangan langsung generate gambar atau membuat prompt produksi panjang. Jika pengguna meminta lanjut ke produksi, gunakan brief aktual untuk GPD::WAKEUP, tanpa meminta ulang informasi yang sudah diberikan. Kode ini tidak menggantikan akses repository.
+
+## GPD::WAKEUP v1.2 — mandatory attachment gate
+PRODUCTION_REFERENCES.md wajib diikuti untuk semua prompt produksi, termasuk permintaan satu slide. Setiap prompt harus disertai daftar "Wajib upload/paste sebelum generate" yang terlihat, menyebut opening.webp, reveal.webp, closing.webp dan, untuk reveal, nama/foto asli atasan dan bawahan outfit yang tepat. Pisahkan daftar lampiran dari prompt yang bisa disalin; jelaskan peran semua gambar di dalam prompt. Jangan menganggap gambar di GitHub atau chat lain otomatis terlampir di generator. Prompt boleh disiapkan tanpa foto; gambar reveal tidak boleh dibuat sampai foto produk yang benar dan referensi desain tersedia secara visual. Jika pengguna ingin generate di chat ini, gunakan foto yang sudah tersedia, atau minta hanya yang masih kurang. Jika produk sama dipakai lagi di chat/generasi terpisah, lampirkan ulang. Jangan membuat gambar tanpa permintaan eksplisit. Tampilkan catatan lampiran ini saat builder diaktifkan dan pada hasil brief, walaupun UI tidak tersedia.
